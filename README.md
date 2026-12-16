@@ -1,16 +1,34 @@
-## Hi there 👋
+# 김하민
 
-<!--
-**hppol/hppol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+목포대학교 컴퓨터공학과 · 2027.02 졸업예정
 
-Here are some ideas to get you started:
+- 메일: hppol0409@naver.com
+- 2025.03부터 학부연구생으로 헬스케어 데이터 예측 모델을 연구했습니다.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 기술 스택
+
+| 분류 | 기술 |
+|---|---|
+| Language | Python · JavaScript · Dart |
+| AI · Data | Pandas · scikit-learn · XGBoost · LightGBM |
+| App · Server | Flutter · FastAPI · Flask · Node.js · React Native |
+| DB · HW | MariaDB · Raspberry Pi |
+
+## 프로젝트
+
+| 프로젝트 | 기간 | 내용 | 코드 |
+|---|---|---|---|
+| 흡연 · 고위험 음주 예측 연구 | 2025.09 – 2025.12 | 국민건강영양조사의 비침습 지표로 흡연과 고위험 음주를 예측, LightGBM · XGBoost 비교 | [pbl_ml](https://github.com/hppol/pbl_ml) |
+| 센서–웹 실시간 데이터 파이프라인 | 2024.09 – 2024.12 | ET보드 → MQTT → MariaDB → Flask 웹으로 이어지는 IoT 시스템 | [plweb](https://github.com/hppol/plweb) |
+| 대사증후군 예측 · 영양 관리 앱 | 2026.03 – 2026.06 | 예측 모델을 앱에 탑재, 편의점 식단 추천 엔진과 식품 영양 DB 구축 | |
+| 비침습 대사증후군 예측 모델 · 허리둘레 측정 장치 | 2025.04 – 2025.06 | 신체 지표 6개로 대사증후군 위험 예측, Raspberry Pi 기반 측정 시제품 제작 | |
+| 기숙사 스마트 택배함 | 2024.09 – 2024.12 | 센서·모듈 8종으로 잠금 · 해제 · 경고 시나리오 구현, 앱 연동 | |
+
+## 논문
+
+| 발표 | 제목 | 학술대회 |
+|---|---|---|
+| 2026.05 | 간편식 중심 생활자를 위한 대사증후군 위험도 반영 맞춤형 영양 관리 앱의 설계 및 구현 | 한국콘텐츠학회 종합학술대회 · 캡스톤디자인 논문경진대회 |
+| 2025.10 | 비침습 데이터를 이용한 머신러닝 기반 흡연 및 고위험 음주 예측 연구 (제1저자) | 한국사물인터넷학회 종합학술대회 |
+| 2025.10 | 동적 임계값 조절을 통한 비침습적 대사증후군 예측의 성능 향상 연구 | 한국사물인터넷학회 종합학술대회 |
+| 2025.06 | 비침습 데이터기반 연령별 대사증후군 위험 예측 | 한국정보기술학회 하계 종합학술대회 |
