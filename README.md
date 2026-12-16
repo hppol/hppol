@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F7C70&height=200&section=header&text=Hamin%20Kim&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=%EB%AA%A9%ED%8F%AC%EB%8C%80%ED%95%99%EA%B5%90%20%EC%BB%B4%ED%93%A8%ED%84%B0%EA%B3%B5%ED%95%99%EA%B3%BC%20%C2%B7%202027.02%20%EC%A1%B8%EC%97%85%EC%98%88%EC%A0%95&descAlignY=58&descSize=18" alt="Hamin Kim" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0F7C70&height=200&section=header&text=Hamin%20Kim&fontColor=ffffff&fontSize=56&fontAlignY=40" alt="Hamin Kim" />
 
 <a href="mailto:hppol0409@naver.com"><img src="https://img.shields.io/badge/hppol0409@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="mail" /></a>
 <a href="https://github.com/hppol"><img src="https://img.shields.io/badge/hppol-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
