@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F7C70&height=200&section=header&text=Hamin%20Kim&fontColor=ffffff&fontSize=56&fontAlignY=40" alt="Hamin Kim" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F7C70,100:6FD6B8&height=220&section=header&text=Hamin%20Kim&fontColor=ffffff&fontSize=60&fontAlignY=36&desc=Welcome%20to%20my%20GitHub&descAlignY=56&descSize=20&animation=fadeIn" alt="Hamin Kim" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=0F7C70&center=true&vCenter=true&width=640&height=50&lines=Python+%C2%B7+Machine+Learning;Flutter+%C2%B7+FastAPI+%C2%B7+Flask;IoT+with+Raspberry+Pi;Data+to+Service" alt="typing" />
+
+<br />
 
 <a href="mailto:hppol0409@naver.com"><img src="https://img.shields.io/badge/hppol0409@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="mail" /></a>
 <a href="https://github.com/hppol"><img src="https://img.shields.io/badge/hppol-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
@@ -8,35 +12,58 @@
 <br />
 <br />
 
+## 👋 About Me 👋
+
+🔭 헬스케어 데이터로 예측 모델을 만들고 있어요
+
+🌱 데이터를 앱 · 서버 · 기기로 이어 붙이는 일에 관심이 많아요
+
+🚗 요즘은 자율주행 기반 모빌리티 플랫폼 과제를 하고 있어요
+
+📝 학술대회 논문 4편 발표
+
+<br />
+
 ## ✨ Tech Stack ✨
 
-**Language**
+**🧩 Language**
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
 
-**AI · Data**
+**📊 AI · Data**
 
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit--learn" />
 <img src="https://img.shields.io/badge/XGBoost-5B5BD6?style=for-the-badge" alt="XGBoost" />
 <img src="https://img.shields.io/badge/LightGBM-2E7D32?style=for-the-badge" alt="LightGBM" />
 
-**App · Server**
+**📱 App · Server**
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/Flask-1F1F1F?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
 <img src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React Native" />
+<img src="https://img.shields.io/badge/React%20Native-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React%20Native" />
 
-**DB · HW**
+**🗄️ DB · HW**
 
 <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" />
-<img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
+<img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry%20Pi" />
+
+**🛠️ Tools**
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge" alt="VS%20Code" />
+<img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white" alt="Notion" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 
 <br />
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F7C70,100:6FD6B8&height=4" width="100%" alt="" />
+
 <br />
 
 ## 🚀 Projects 🚀
@@ -68,6 +95,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0F7C70&height=100&section=footer" alt="" />
+<br />
+
+<img src="https://komarev.com/ghpvc/?username=hppol&label=Profile%20Views&color=0F7C70&style=for-the-badge" alt="profile views" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6FD6B8,100:0F7C70&height=120&section=footer" alt="" />
 
 </div>
